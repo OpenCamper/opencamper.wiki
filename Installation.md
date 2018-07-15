@@ -58,8 +58,8 @@ Vergesse nicht die noch zu ändern!
 ## Installation von OpenCamper
 Ab jetzt gehts ans eingemachte, jetzt installieren und konfigurieren alle notwendigen Dienste und richten OpenCamper ein.
 
-### Aktuallisieren des Systemes
-Schon richtig, hört sich erstmal blöd an aber zuerst aktuallisieren wir die Paketquellen und machen ein System Update.
+### Aktualisieren des Systems
+Schon richtig, hört sich erstmal blöd an aber zuerst aktualisieren wir die Paket quellen und machen ein System Update.
 ```
 sudo apt-get update && sudo apt-get upgrade
 ```

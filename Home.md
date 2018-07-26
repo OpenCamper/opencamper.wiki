@@ -15,7 +15,7 @@ So, jetzt will ich euch nicht länger auf die Folter spannen, hier eine Liste mi
 | **Digitale Wasserwaage**  | [Gyro Sensor](https://amzn.to/2mFJRla)(*)                                         | Digitale Wasserwage (Ausrichten des Campers) |
 | **GPS**                   | [GPS](https://amzn.to/2uvKEJ1)(*)                                                 | Wo steht der Camper, fährt er gerade? Wie schnell? (Alarmanlage) |
 | **Reifendruck**           | [TPMS](https://amzn.to/2mi9R61)(*)                                                | Reifendruck / Temperatur Sensoren |
-| **Netzwerk**              | [Router](https://amzn.to/2unNpwz)(*)                                              | Internes Netz / WLAN Client / LTE |
+| **Netzwerk**              | [Router](https://amzn.to/2mMQYIG)(*)                                              | Internes Netz / WLAN Client / LTE (Welcher Router genau ist eigentlich egal, er sollte nur USB haben und OpenWRT kompatibel sein. Achtet hier auch auf die Version des Routers) |
 |                           | [LTE Stick](https://amzn.to/2uoR8dc)(*)                                           | Dieser baut die Verbindung ins Internet auf wenn kein WLAN in Reichweite ist |
 | **VPN Client**            |                                                                                   | Remote den Camper in einen VPN Server einwählen lassen (Main MQTT) wenn man ihn braucht (Hierfür braucht der Camper eine Internet-Verbindung, kann WLAN oder auch LTE sein) |
 | **Stromversorgung**       | [Spannungswandler](https://amzn.to/2uu54So)(*)                                    | Nachdem ich ein 24v System im Camper habe, hab ich mir hier was gegönnt. 2x70A Wandler von 24v auf 12v. Können über die Software an und abgeschalten werden. |

@@ -76,7 +76,7 @@ Zum übernehmen müssen wir den Raspi einmal neu starten.
 
 ### Dienste installieren
 ```
-sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml mysql-server apache2 python3 i2c-tools python3-smbus python3-pip mosquitto git screen gpsd gpsd-clients python-gps composer
+sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml mysql-server apache2 python3 i2c-tools python3-smbus python3-pip mosquitto git screen gpsd gpsd-clients python-gps composer influxdb
 sudo pip3 install paho-mqtt requests psutil
 ```
 

@@ -108,11 +108,14 @@ sudo mv /opt/opencamper/www/application/config/database.php.template /opt/openca
 ```
 
 ### Datenbank fürs Webinterface einrichten
+`NEWUSER` solltest du mit einem Benutzernamen ersetzen den du dir selbst ausdenken kannst ;)
+
+`PASSWORD` ebenfalls mit einem sinnvollen Passwort ersetzen.
 ```
 sudo mysql -uroot
 CREATE DATABASE opencamper;
-CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
-GRANT ALL PRIVILEGES ON opencamper.* TO 'newuser'@'localhost';
+CREATE USER 'NEWUSER'@'localhost' IDENTIFIED BY 'PASSWORD';
+GRANT ALL PRIVILEGES ON opencamper.* TO 'NEWUSER'@'localhost';
 FLUSH PRIVILEGES;
 quit
 ```

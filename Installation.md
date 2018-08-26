@@ -147,14 +147,13 @@ Wichtig sind hier folgende Felder:
 Damit ist das Webinterface (erstmal) fertig eingerichtet. Anmelden kannst du dich jetzt schon mit dem Benutzer `admin@opencamper.local` und dem Passwort `admin`.
 
 ### Daten holen
-Im großen und ganzen war es das jetzt auch schon. Die Scripts starte ich meist in einem Screen, das ist einfacher zum debuggen.
+Im großen und ganzen war es das jetzt auch schon. Die Scripts starte ich in einem Screen, das ist einfacher zum debuggen ;)
 
-z.B. das Gyro Script:
+Inzwischen reicht es einfach den Watchdog zu starten, der kümmert sich um die einzelnen Dienste und hält sie am laufen.
 ```
-screen -dm -S gyro python3 /opt/opencamper/gyro.py
+screen -dm -S watchdog python3 /opt/opencamper/watchdog.py
 ```
 
 Ich werde aber auch noch was inst Webinterface mit einbauen wo man die Dienste aktivieren und deaktivieren kann.
-Bis dahin musst du halt in die Commandozeile.
 
 Für die paar Tage Arbeit die da bisher drinnen stecken, muss das so aber auch erstmal ausreichen, sonst gibt es ja für später keine Verbesserungen mehr ;)

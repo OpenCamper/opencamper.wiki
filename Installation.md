@@ -126,6 +126,8 @@ sudo mysql -uroot --database opencamper < /opt/opencamper/install/database.sql
 ### System konfigurieren
 #### URL festlegen
 Zuerst öffnet ihr die Datei /opt/opencamper/www/application/config/config.php und legt eine Domain fest. Für den Anfang reicht hier die IP Adresse eures Raspberrys. Ihr könnt aber auch eine Domain dafür anlegen wenn ihr eine habt ;)
+
+Die IP Adresse 10.10.31.2 ist die IP die ihr von eurem Router für den RasPI erhalten habt. Dies bitte im Router nachschauen und anpassen.
 ```
 $config['base_url'] = 'http://10.10.31.2/';
 ```

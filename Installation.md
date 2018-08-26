@@ -43,6 +43,10 @@ network={
   key_mgmt=WPA-PSK
 }
 ```
+`DEINE-SSID` ist die SSID (WLAN Name) deines WLANs in das du den RasPI hängen willst.
+
+`PASSWORT` ist das zugehörige Passwort.
+
 
 #### Der erste Start
 Jetzt ab mit der Karte in den Raspberry PI und Strom dran. Am einfachsten machst du das beim ersten mal mit einem Monitor und einer Tastatur damit du siehst wenn irgendwelche Fehler auftretten.

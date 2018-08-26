@@ -88,6 +88,8 @@ sudo pip3 install paho-mqtt requests psutil pygatt "pygatt[GATTTOOL]" pexpect
 Nun können wir OpenCamper runterladen. Nachdem GIT eine geniale Sache ist, nutzen wir das auch dafür ;)
 ```
 sudo git clone https://github.com/mcules/opencamper.git /opt/opencamper
+cd /opt/opencamper/www
+composer install
 ```
 
 ### Dienste aktivieren

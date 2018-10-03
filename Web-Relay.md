@@ -1,1 +1,1 @@
-`pip install sainsmart`
+`pip install sainsmart typing`
